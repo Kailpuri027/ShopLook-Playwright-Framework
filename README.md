@@ -25,5 +25,5 @@
 ## Environment variables
 
 - BASE_URL: base application URL
+- TEST_NAME: test login name
 - TEST_EMAIL: test login email
-- TEST_PASSWORD: test login password
